@@ -1,3 +1,44 @@
+# 🎨 Pixel Art Maker
+
+A cute pastel-themed Pixel Art Maker built with React that allows users to create pixel art, animate frames, and export their creations as PNGs or GIFs.
+
+---
+
+## ✨ Features
+
+- 🎨 Draw colorful pixel art
+- 🧽 Eraser tool
+- 📏 Adjustable canvas size
+- 🔍 Adjustable pixel size
+- 🎞 Frame-by-frame animation system
+- 📄 Duplicate frames
+- 🗑 Delete frames
+- ↔ Drag & drop frame reordering
+- ▶ Animation playback
+- 💾 Export as PNG
+- 🎥 Export animations as GIF
+- 💖 Cute retro-inspired pastel UI
+
+---
+
+## 🛠 Built With
+
+- React
+- JavaScript
+- HTML/CSS
+- html2canvas
+- gifshot
+- @hello-pangea/dnd
+
+---
+
+## 🚀 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/aribah123armin/Pixel-Art-Maker.git
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
